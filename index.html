@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kediri: Warisan Budaya & Energi Masa Depan</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loader">
+        <div class="spinner"></div>
+        <h3 style="letter-spacing: 2px;">MEMBUAT KONEKSI...</h3>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">VISIT<span class="text-gold">KEDIRI</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#culture">Budaya</a></li>
+            <li><a href="#energy">Inovasi Energi</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <img src="slg.jpg" alt="Simpang Lima Gumul" class="bg-image">
+        
+        <div class="floating-element shape-1"></div>
+        <div class="floating-element shape-2"></div>
+
+        <div class="hero-content">
+            <h1 class="glitch">KEDIRI RAYA</h1>
+            <p class="subtitle">Harmoni Peradaban Kuno Kerajaan Kadiri & Visi Masa Depan Energi Terbarukan.</p>
+            <div class="cta-group">
+                <a href="#culture" class="btn btn-primary">Eksplorasi Budaya</a>
+                <a href="#energy" class="btn btn-secondary">Teknologi Hijau</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="culture">
+        <div class="container">
+            <div class="section-title">
+                <h2>Jejak <span class="text-gold">Leluhur</span></h2>
+                <p>Kekayaan intelektual dan seni yang melintasi zaman.</p>
+            </div>
+
+            <div class="card-grid">
+                <div class="card" onclick="openModal('modal1')">
+                    <div class="card-image">
+                        <img src="kerajaan kediri.jpg" alt="Sejarah">
+                    </div>
+                    <div class="card-content">
+                        <h3>Era Kerajaan</h3>
+                        <p>Mengungkap misteri kejayaan Raja Jayabaya dan ramalan masa depan nusantara.</p>
+                        <button class="btn-text">Selengkapnya <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="card" onclick="openModal('modal2')">
+                    <div class="card-image">
+                        <img src="tenun.jpg" alt="Tenun">
+                    </div>
+                    <div class="card-content">
+                        <h3>Tenun Ikat Bandar</h3>
+                        <p>Kearifan lokal Bandar Kidul yang menghasilkan wastra bernilai ekspor tinggi.</p>
+                        <button class="btn-text">Selengkapnya <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="card" onclick="openModal('modal3')">
+                    <div class="card-image">
+                        <img src="cerita panji.jpeg" alt="Panji">
+                    </div>
+                    <div class="card-content">
+                        <h3>Cerita Panji</h3>
+                        <p>Roman asli Kediri yang diakui UNESCO sebagai Memory of the World.</p>
+                        <button class="btn-text">Selengkapnya <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="energy" class="section-gradient">
+        <div class="container">
+            <div class="row">
+                <div class="col-text">
+                    <div class="section-title" style="text-align: left; margin-bottom: 30px;">
+                        <h2>Kediri <span class="text-green">Hijau</span></h2>
+                        <p>Transformasi menuju kemandirian energi berbasis lingkungan.</p>
+                    </div>
+                    
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <i class="fas fa-solar-panel icon-glow"></i>
+                            <div>
+                                <h4 style="color:white; margin-bottom: 5px;">Tenaga Surya Perkotaan</h4>
+                                <p style="font-size: 0.9rem;">Instalasi panel surya pada gedung pemerintahan dan ruang publik untuk mengurangi emisi karbon.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-leaf icon-glow"></i>
+                            <div>
+                                <h4 style="color:white; margin-bottom: 5px;">Biogas Limbah Ternak</h4>
+                                <p style="font-size: 0.9rem;">Inovasi warga lereng Wilis mengubah limbah menjadi sumber gas memasak mandiri.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="openModal('modal4')">Lihat Data Statistik</button>
+                </div>
+                
+                <div class="col-visual">
+                    <div class="energy-circle">
+                        <div class="orbit">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="core">
+                            <span>ECO</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; X2 DHARSANARA KELOMPOK 1 Project. Designed for Educational Purpose.</p>
+    </footer>
+
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('modal1')">&times;</span>
+            <h2>Sejarah Kerajaan Kadiri</h2>
+            <img src="kerajaan kediri.jpg" class="modal-img">
+            <div style="line-height: 1.8;">
+                <p>Kerajaan Kadiri atau Kediri adalah sebuah kerajaan yang terdapat di Jawa Timur antara tahun 1042-1222. Kerajaan ini berpusat di kota Dahanapura, yang merupakan nama lain dari Kota Kediri saat ini.</p>
+                <br>
+                <h4>Peninggalan & Kejayaan</h4>
+                <p>Puncak kejayaan Kerajaan Kediri terjadi pada masa pemerintahan Raja Jayabaya (1135-1157 M). Di bawah kepemimpinannya, bidang sastra berkembang pesat. Kitab Kakawin Bharatayuddha digubah oleh Mpu Sedah dan diselesaikan oleh Mpu Panuluh.</p>
+                <br>
+                <p>Situs-situs penting seperti Petilasan Sri Aji Jayabaya di Menang, Pagu, masih menjadi destinasi wisata religi dan budaya hingga saat ini.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('modal2')">&times;</span>
+            <h2>Tenun Ikat Bandar Kidul</h2>
+            <img src="tenun.jpg" class="modal-img">
+            <p>Sentra Tenun Ikat di Kelurahan Bandar Kidul, Kecamatan Mojoroto, Kota Kediri merupakan warisan turun-temurun. Berbeda dengan tenun daerah lain, Tenun Ikat Kediri memiliki motif khas seperti 'ceplok', 'tirto tirjo', dan kuncup melati.</p>
+            <br>
+            <p>Proses pembuatannya masih menggunakan ATBM (Alat Tenun Bukan Mesin), menjaga kualitas dan nilai seni yang tinggi. Produk ini telah menjadi seragam wajib instansi di Kediri dan diekspor ke mancanegara.</p>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('modal3')">&times;</span>
+            <h2>Cerita Panji</h2>
+            <p>Cerita Panji adalah kumpulan cerita yang berasal dari masa Kerajaan Kediri. Kisah ini menceritakan romansa Raden Panji Inu Kertapati dan Dewi Sekartaji.</p>
+            <p>Pada tahun 2017, naskah Cerita Panji ditetapkan oleh UNESCO sebagai Memory of the World (MOW). Ini membuktikan bahwa budaya Kediri memiliki pengaruh global, menyebar hingga ke Thailand (Inao) dan Kamboja.</p>
+        </div>
+    </div>
+
+    <div id="modal4" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('modal4')">&times;</span>
+            <h2>Statistik Energi Hijau Kediri</h2>
+            <table border="1" style="width:100%; border-collapse: collapse; border-color: var(--glass-border); margin-top: 20px;">
+                <tr style="background: var(--primary-dark);">
+                    <th style="padding: 10px;">Jenis Energi</th>
+                    <th style="padding: 10px;">Kapasitas</th>
+                    <th style="padding: 10px;">Lokasi Utama</th>
+                </tr>
+                <tr>
+                    <td style="padding: 10px;">Biogas Ternak</td>
+                    <td style="padding: 10px;">150+ Unit Reaktor</td>
+                    <td style="padding: 10px;">Kawasan Lereng Wilis</td>
+                </tr>
+                <tr>
+                    <td style="padding: 10px;">Panel Surya (PLTS)</td>
+                    <td style="padding: 10px;">Target 20% Gedung Publik</td>
+                    <td style="padding: 10px;">Kantor Pemerintahan Kota</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
